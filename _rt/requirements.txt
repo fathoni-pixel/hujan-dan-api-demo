@@ -1,0 +1,8 @@
+numpy
+pyproj
+h5py
+rasterio
+shapely>=2
+httpx
+zstandard
+pillow

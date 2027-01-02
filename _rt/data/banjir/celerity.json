@@ -1,0 +1,111 @@
+{
+ "celerity_ms": 2.452,
+ "jeda_jam": 12.0,
+ "sumber": "GloFAS v4 harian (CEMS, via Open-Meteo) 2010-2025, 14 titik (sebagian; server sibuk); jeda lereng 12 jam diasumsikan",
+ "r2": 0.6,
+ "garis_bebas": {
+  "titik_potong_jam": 13.7,
+  "jam_per_km": 0.1133
+ },
+ "dibuat": "2026-12-08T09:03+00:00",
+ "titik": [
+  {
+   "kode": "5080176600",
+   "nama": "Musi",
+   "jarak_km": 84.8,
+   "jeda_hari": 0.8,
+   "r": 0.83
+  },
+  {
+   "kode": "5080182610",
+   "nama": "Ogan",
+   "jarak_km": 97.9,
+   "jeda_hari": 0.88,
+   "r": 0.66
+  },
+  {
+   "kode": "5080176640",
+   "nama": "Lematang",
+   "jarak_km": 80.8,
+   "jeda_hari": 1.22,
+   "r": 0.75
+  },
+  {
+   "kode": "5080182170",
+   "nama": "Komering",
+   "jarak_km": 67.7,
+   "jeda_hari": 0.76,
+   "r": 0.65
+  },
+  {
+   "kode": "5080176040",
+   "nama": "Musi",
+   "jarak_km": 122.0,
+   "jeda_hari": 0.93,
+   "r": 0.78
+  },
+  {
+   "kode": "5080182230",
+   "nama": "Lempuing",
+   "jarak_km": 76.8,
+   "jeda_hari": 1.37,
+   "r": 0.41
+  },
+  {
+   "kode": "5080175880",
+   "nama": "Musi",
+   "jarak_km": 136.2,
+   "jeda_hari": 0.97,
+   "r": 0.78
+  },
+  {
+   "kode": "5080175940",
+   "nama": "Batang Hari Leko",
+   "jarak_km": 118.9,
+   "jeda_hari": 1.29,
+   "r": 0.58
+  },
+  {
+   "kode": "5080175120",
+   "nama": "Musi",
+   "jarak_km": 169.2,
+   "jeda_hari": 1.16,
+   "r": 0.74
+  },
+  {
+   "kode": "5080174840",
+   "nama": "Musi",
+   "jarak_km": 181.3,
+   "jeda_hari": 1.22,
+   "r": 0.72
+  },
+  {
+   "kode": "5080181480",
+   "nama": "Lematang",
+   "jarak_km": 186.3,
+   "jeda_hari": 1.71,
+   "r": 0.69
+  },
+  {
+   "kode": "5080184200",
+   "nama": "Ogan",
+   "jarak_km": 124.6,
+   "jeda_hari": 1.14,
+   "r": 0.65
+  },
+  {
+   "kode": "5080181800",
+   "nama": "Lematang",
+   "jarak_km": 234.1,
+   "jeda_hari": 1.96,
+   "r": 0.66
+  },
+  {
+   "kode": "5080173030",
+   "nama": "Musi",
+   "jarak_km": 263.2,
+   "jeda_hari": 1.75,
+   "r": 0.68
+  }
+ ]
+}
